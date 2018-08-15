@@ -1,5 +1,5 @@
 ### Methods
 
-* substring
-* before
-* after
+substring
+before
+after
