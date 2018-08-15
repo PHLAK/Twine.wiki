@@ -3,7 +3,7 @@ Twine\Str::substring( int $start [, int $length = null ] ) : Twine\Str
 ```
 Return part of the string.
 
-### Parameters
+#### Parameters
 
 | Parameter | Description                        |
 | --------- | ---------------------------------- |
