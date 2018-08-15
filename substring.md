@@ -1,9 +1,9 @@
-> Return part of the string.
-
 ```php
 Twine\Str::substring( int $start [, int $length = null ] ) : Twine\Str
 ```
+Return part of the string.
 
+### Parameters
 
 | Parameter | Description                        |
 | --------- | ---------------------------------- |
