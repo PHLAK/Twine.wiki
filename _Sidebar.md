@@ -1,5 +1,5 @@
-Test
+### Methods
 
-Test 2
-
-Test 3
+* substring
+* before
+* after
